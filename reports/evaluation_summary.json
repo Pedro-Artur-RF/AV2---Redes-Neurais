@@ -1,0 +1,357 @@
+{
+  "primary_variant": "smoothed_sigmoid_perceptron",
+  "models": {
+    "smoothed_sigmoid_perceptron__val": {
+      "n": 286,
+      "prevalence": 0.08391608391608392,
+      "pr_auc": 0.10359110687409408,
+      "brier_score": 0.07675232536969143,
+      "log_loss": 0.2861123244964394
+    },
+    "classic_rosenblatt_calibrated__val": {
+      "n": 286,
+      "prevalence": 0.08391608391608392,
+      "pr_auc": 0.3614379243735745,
+      "brier_score": 0.0674649944070357,
+      "log_loss": 0.24157151858266593
+    },
+    "mlp__val": {
+      "n": 286,
+      "prevalence": 0.08391608391608392,
+      "pr_auc": 0.39004594391228375,
+      "brier_score": 0.06399290733613905,
+      "log_loss": 0.22067193793324158
+    },
+    "smoothed_sigmoid_perceptron__test": {
+      "n": 405,
+      "prevalence": 0.0962962962962963,
+      "pr_auc": 0.08460371721654246,
+      "brier_score": 0.08856878928325468,
+      "log_loss": 0.3252527486936971
+    },
+    "classic_rosenblatt_calibrated__test": {
+      "n": 405,
+      "prevalence": 0.0962962962962963,
+      "pr_auc": 0.1270878373705682,
+      "brier_score": 0.09283720685794909,
+      "log_loss": 0.3310974888173197
+    },
+    "mlp__test": {
+      "n": 405,
+      "prevalence": 0.0962962962962963,
+      "pr_auc": 0.16824230966506576,
+      "brier_score": 0.08743986865768534,
+      "log_loss": 0.3293778840498779
+    },
+    "smoothed_sigmoid_perceptron__test_sem_chronicled": {
+      "n": 304,
+      "prevalence": 0.0756578947368421,
+      "pr_auc": 0.06695813284575643,
+      "brier_score": 0.07148276225598997,
+      "log_loss": 0.27582492638159306
+    },
+    "classic_rosenblatt_calibrated__test_sem_chronicled": {
+      "n": 304,
+      "prevalence": 0.0756578947368421,
+      "pr_auc": 0.09663378520593603,
+      "brier_score": 0.0767226584563293,
+      "log_loss": 0.2844066380237969
+    },
+    "mlp__test_sem_chronicled": {
+      "n": 304,
+      "prevalence": 0.0756578947368421,
+      "pr_auc": 0.14057522898811053,
+      "brier_score": 0.07157164733566006,
+      "log_loss": 0.2635115975178825
+    }
+  },
+  "baselines": {
+    "baseline_prevalencia": {
+      "n": 405,
+      "prevalence": 0.0962962962962963,
+      "pr_auc": 0.0962962962962963,
+      "brier_score": 0.08947549321110669,
+      "log_loss": 0.32784123754092886
+    },
+    "baseline_recencia": {
+      "n": 405,
+      "prevalence": 0.0962962962962963,
+      "pr_auc": 0.07303523053661257,
+      "brier_score": 0.20155829903977557,
+      "log_loss": 0.667783999375104
+    },
+    "baseline_razao_espera": {
+      "n": 405,
+      "prevalence": 0.0962962962962963,
+      "pr_auc": 0.07998764214452378,
+      "brier_score": 0.20038047565533512,
+      "log_loss": 0.6615795899095547
+    }
+  },
+  "hit_rate_at_k": {
+    "smoothed_sigmoid_perceptron": {
+      "por_versao": [
+        {
+          "versao": "6.6",
+          "raridade": "4 Estrelas",
+          "k": 6,
+          "reruns_reais": 5,
+          "acertos_top_k": 0,
+          "hit_rate": 0.0,
+          "precision_at_k": 0.0
+        },
+        {
+          "versao": "6.7",
+          "raridade": "4 Estrelas",
+          "k": 6,
+          "reruns_reais": 13,
+          "acertos_top_k": 2,
+          "hit_rate": 0.154,
+          "precision_at_k": 0.333
+        },
+        {
+          "versao": "7.0",
+          "raridade": "4 Estrelas",
+          "k": 6,
+          "reruns_reais": 5,
+          "acertos_top_k": 0,
+          "hit_rate": 0.0,
+          "precision_at_k": 0.0
+        },
+        {
+          "versao": "7.1",
+          "raridade": "4 Estrelas",
+          "k": 6,
+          "reruns_reais": 6,
+          "acertos_top_k": 1,
+          "hit_rate": 0.167,
+          "precision_at_k": 0.167
+        },
+        {
+          "versao": "6.6",
+          "raridade": "5 Estrelas",
+          "k": 4,
+          "reruns_reais": 2,
+          "acertos_top_k": 0,
+          "hit_rate": 0.0,
+          "precision_at_k": 0.0
+        },
+        {
+          "versao": "6.7",
+          "raridade": "5 Estrelas",
+          "k": 4,
+          "reruns_reais": 3,
+          "acertos_top_k": 0,
+          "hit_rate": 0.0,
+          "precision_at_k": 0.0
+        },
+        {
+          "versao": "7.0",
+          "raridade": "5 Estrelas",
+          "k": 4,
+          "reruns_reais": 3,
+          "acertos_top_k": 0,
+          "hit_rate": 0.0,
+          "precision_at_k": 0.0
+        },
+        {
+          "versao": "7.1",
+          "raridade": "5 Estrelas",
+          "k": 4,
+          "reruns_reais": 2,
+          "acertos_top_k": 0,
+          "hit_rate": 0.0,
+          "precision_at_k": 0.0
+        }
+      ],
+      "media_hit_rate": {
+        "4 Estrelas": 0.08012820512820512,
+        "5 Estrelas": 0.0
+      },
+      "media_precision_at_k": {
+        "4 Estrelas": 0.125,
+        "5 Estrelas": 0.0
+      }
+    },
+    "classic_rosenblatt_calibrated": {
+      "por_versao": [
+        {
+          "versao": "6.6",
+          "raridade": "4 Estrelas",
+          "k": 6,
+          "reruns_reais": 5,
+          "acertos_top_k": 0,
+          "hit_rate": 0.0,
+          "precision_at_k": 0.0
+        },
+        {
+          "versao": "6.7",
+          "raridade": "4 Estrelas",
+          "k": 6,
+          "reruns_reais": 13,
+          "acertos_top_k": 1,
+          "hit_rate": 0.077,
+          "precision_at_k": 0.167
+        },
+        {
+          "versao": "7.0",
+          "raridade": "4 Estrelas",
+          "k": 6,
+          "reruns_reais": 5,
+          "acertos_top_k": 2,
+          "hit_rate": 0.4,
+          "precision_at_k": 0.333
+        },
+        {
+          "versao": "7.1",
+          "raridade": "4 Estrelas",
+          "k": 6,
+          "reruns_reais": 6,
+          "acertos_top_k": 0,
+          "hit_rate": 0.0,
+          "precision_at_k": 0.0
+        },
+        {
+          "versao": "6.6",
+          "raridade": "5 Estrelas",
+          "k": 4,
+          "reruns_reais": 2,
+          "acertos_top_k": 1,
+          "hit_rate": 0.5,
+          "precision_at_k": 0.25
+        },
+        {
+          "versao": "6.7",
+          "raridade": "5 Estrelas",
+          "k": 4,
+          "reruns_reais": 3,
+          "acertos_top_k": 1,
+          "hit_rate": 0.333,
+          "precision_at_k": 0.25
+        },
+        {
+          "versao": "7.0",
+          "raridade": "5 Estrelas",
+          "k": 4,
+          "reruns_reais": 3,
+          "acertos_top_k": 0,
+          "hit_rate": 0.0,
+          "precision_at_k": 0.0
+        },
+        {
+          "versao": "7.1",
+          "raridade": "5 Estrelas",
+          "k": 4,
+          "reruns_reais": 2,
+          "acertos_top_k": 0,
+          "hit_rate": 0.0,
+          "precision_at_k": 0.0
+        }
+      ],
+      "media_hit_rate": {
+        "4 Estrelas": 0.11923076923076924,
+        "5 Estrelas": 0.20833333333333331
+      },
+      "media_precision_at_k": {
+        "4 Estrelas": 0.125,
+        "5 Estrelas": 0.125
+      }
+    },
+    "mlp": {
+      "por_versao": [
+        {
+          "versao": "6.6",
+          "raridade": "4 Estrelas",
+          "k": 6,
+          "reruns_reais": 5,
+          "acertos_top_k": 1,
+          "hit_rate": 0.2,
+          "precision_at_k": 0.167
+        },
+        {
+          "versao": "6.7",
+          "raridade": "4 Estrelas",
+          "k": 6,
+          "reruns_reais": 13,
+          "acertos_top_k": 2,
+          "hit_rate": 0.154,
+          "precision_at_k": 0.333
+        },
+        {
+          "versao": "7.0",
+          "raridade": "4 Estrelas",
+          "k": 6,
+          "reruns_reais": 5,
+          "acertos_top_k": 1,
+          "hit_rate": 0.2,
+          "precision_at_k": 0.167
+        },
+        {
+          "versao": "7.1",
+          "raridade": "4 Estrelas",
+          "k": 6,
+          "reruns_reais": 6,
+          "acertos_top_k": 1,
+          "hit_rate": 0.167,
+          "precision_at_k": 0.167
+        },
+        {
+          "versao": "6.6",
+          "raridade": "5 Estrelas",
+          "k": 4,
+          "reruns_reais": 2,
+          "acertos_top_k": 2,
+          "hit_rate": 1.0,
+          "precision_at_k": 0.5
+        },
+        {
+          "versao": "6.7",
+          "raridade": "5 Estrelas",
+          "k": 4,
+          "reruns_reais": 3,
+          "acertos_top_k": 1,
+          "hit_rate": 0.333,
+          "precision_at_k": 0.25
+        },
+        {
+          "versao": "7.0",
+          "raridade": "5 Estrelas",
+          "k": 4,
+          "reruns_reais": 3,
+          "acertos_top_k": 1,
+          "hit_rate": 0.333,
+          "precision_at_k": 0.25
+        },
+        {
+          "versao": "7.1",
+          "raridade": "5 Estrelas",
+          "k": 4,
+          "reruns_reais": 2,
+          "acertos_top_k": 0,
+          "hit_rate": 0.0,
+          "precision_at_k": 0.0
+        }
+      ],
+      "media_hit_rate": {
+        "4 Estrelas": 0.18012820512820513,
+        "5 Estrelas": 0.41666666666666663
+      },
+      "media_precision_at_k": {
+        "4 Estrelas": 0.20833333333333331,
+        "5 Estrelas": 0.25
+      }
+    },
+    "baseline_recencia": {
+      "media_hit_rate": {
+        "4 Estrelas": 0.060897435897435896,
+        "5 Estrelas": 0.0
+      }
+    },
+    "baseline_razao_espera": {
+      "media_hit_rate": {
+        "4 Estrelas": 0.08012820512820512,
+        "5 Estrelas": 0.0
+      }
+    }
+  }
+}

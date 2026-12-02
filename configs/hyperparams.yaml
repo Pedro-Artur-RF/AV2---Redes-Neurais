@@ -1,0 +1,59 @@
+seed: 42
+
+paths:
+  raw_csv: data/raw/genshin_banners_timeline.csv
+  interim_dir: data/interim
+  processed_dir: data/processed
+  scaler: artifacts/scalers/standard_scaler.joblib
+  model: artifacts/weights/perceptron_model.joblib
+  reports_dir: reports
+
+filter:
+  future_version_min: "7.2"        # linhas com Versao_Banner >= isto são removidas (e guardadas à parte)
+  last_concluded_version: "7.1"
+
+chronicled:
+  versions_hint: ["4.5", "6.0"]    # versões citadas no DSL
+  auto_detect_min_rows: 15         # versões com >= N linhas também são marcadas (detecta p.ex. 6.7)
+  train_policy: exclude            # exclude | downweight | keep  (aplica-se só ao TREINO)
+  downweight_factor: 0.25
+
+time:
+  days_per_version: 42
+
+features:
+  density_window: 3
+  default_wait_versions: 6.0       # fallback quando não há nenhum intervalo histórico
+
+split:
+  train_max: "6.2"
+  val_versions: ["6.3", "6.4", "6.5"]
+  test_versions: ["6.6", "6.7", "7.0", "7.1"]
+  cv_internal_holdout_versions: 3  # cauda temporal usada p/ early stopping/Platt nos folds expanding-window
+
+model:
+  variant: smoothed_sigmoid_perceptron   # ou classic_rosenblatt_calibrated — usado agora como baseline avançada
+  learning_rate: 0.01
+  max_epochs: 300
+  l2_alpha: 0.001
+  class_weight: balanced
+  early_stopping_patience: 20
+  batch_size: 64
+  lr_decay: 0.01
+  calibrate: true                  # Platt scaling ajustado no conjunto de validação
+  random_seed: 42
+
+mlp:
+  hidden_layer_sizes: [8]          # 1 camada oculta, 8 neurônios — rasa de propósito (dataset pequeno)
+  activation: relu
+  solver: adam
+  alpha: 0.001                     # regularização L2, mesma ordem de grandeza do l2_alpha do perceptron
+  max_iter: 500
+  early_stopping: false            # early stopping manual via holdout temporal (igual ao perceptron)
+  early_stopping_patience: 20
+  random_seed: 42
+
+evaluation:
+  k_5star: 4
+  k_4star: 6
+  calibration_bins: 8

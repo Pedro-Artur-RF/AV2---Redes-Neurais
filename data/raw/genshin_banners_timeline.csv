@@ -1,0 +1,541 @@
+﻿Personagem,Raridade,Versao_Lancamento,Aparicao_Numero,Total_Aparicoes,Tipo_Banner,Versao_Banner,Versoes_Desde_Banner_Anterior,Dias_Desde_Banner_Anterior,Ultimo_Banner_Versao,Versoes_Desde_Ultimo_Banner,Dias_Desde_Ultimo_Banner
+Ganyu,5 Estrelas,1.2,1,4,Lançamento,1.2,0.0,0.0,3.6,31,1274
+Ganyu,5 Estrelas,1.2,2,4,Rerun 1,2.4,8.0,357.0,3.6,31,1274
+Ganyu,5 Estrelas,1.2,3,4,Rerun 2,3.0,4.0,206.0,3.6,31,1274
+Ganyu,5 Estrelas,1.2,4,4,Rerun 3,3.6,5.0,217.0,3.6,31,1274
+Sangonomiya Kokomi,5 Estrelas,2.1,1,4,Lançamento,2.1,0.0,0.0,3.8,29,1189
+Sangonomiya Kokomi,5 Estrelas,2.1,2,4,Rerun 1,2.5,3.0,147.0,3.8,29,1189
+Sangonomiya Kokomi,5 Estrelas,2.1,3,4,Rerun 2,3.0,3.0,164.0,3.8,29,1189
+Sangonomiya Kokomi,5 Estrelas,2.1,4,4,Rerun 3,3.8,7.0,301.0,3.8,29,1189
+Tartaglia,5 Estrelas,1.1,1,5,Lançamento,1.1,0.0,0.0,4.0,28,1148
+Tartaglia,5 Estrelas,1.1,2,5,Rerun 1,1.4,2.0,126.0,4.0,28,1148
+Tartaglia,5 Estrelas,1.1,3,5,Rerun 2,2.2,4.0,168.0,4.0,28,1148
+Tartaglia,5 Estrelas,1.1,4,5,Rerun 3,3.2,8.0,381.0,4.0,28,1148
+Tartaglia,5 Estrelas,1.1,5,5,Rerun 4,4.0,6.0,273.0,4.0,28,1148
+Kamisato Ayato,5 Estrelas,2.6,1,3,Lançamento,2.6,0.0,0.0,4.2,26,1064
+Kamisato Ayato,5 Estrelas,2.6,2,3,Rerun 1,3.3,5.0,252.0,4.2,26,1064
+Kamisato Ayato,5 Estrelas,2.6,3,3,Rerun 2,4.2,7.0,315.0,4.2,26,1064
+Cyno,5 Estrelas,3.1,1,3,Lançamento,3.1,0.0,0.0,4.2,26,1064
+Cyno,5 Estrelas,3.1,2,3,Rerun 1,3.5,3.0,137.0,4.2,26,1064
+Cyno,5 Estrelas,3.1,3,3,Rerun 2,4.2,5.0,252.0,4.2,26,1064
+Kamisato Ayaka,5 Estrelas,2.0,1,4,Lançamento,2.0,0.0,0.0,4.3,25,1042
+Kamisato Ayaka,5 Estrelas,2.0,2,4,Rerun 1,2.6,5.0,252.0,4.3,25,1042
+Kamisato Ayaka,5 Estrelas,2.0,3,4,Rerun 2,3.5,7.0,294.0,4.3,25,1042
+Kamisato Ayaka,5 Estrelas,2.0,4,4,Rerun 3,4.3,6.0,252.0,4.3,25,1042
+Yoimiya,5 Estrelas,2.0,1,5,Lançamento,2.0,0.0,0.0,4.3,25,1022
+Yoimiya,5 Estrelas,2.0,2,5,Rerun 1,2.8,,,4.3,25,1022
+Yoimiya,5 Estrelas,2.0,3,5,Rerun 2,3.2,2.0,70.0,4.3,25,1022
+Yoimiya,5 Estrelas,2.0,4,5,Rerun 3,3.7,4.0,186.0,4.3,25,1022
+Yoimiya,5 Estrelas,2.0,5,5,Rerun 4,4.3,4.0,210.0,4.3,25,1022
+Xiao,5 Estrelas,1.3,1,5,Lançamento,1.3,0.0,0.0,4.4,24,980
+Xiao,5 Estrelas,1.3,2,5,Rerun 1,2.4,,,4.4,24,980
+Xiao,5 Estrelas,1.3,3,5,Rerun 2,2.7,2.0,125.0,4.4,24,980
+Xiao,5 Estrelas,1.3,4,5,Rerun 3,3.4,5.0,210.0,4.4,24,980
+Xiao,5 Estrelas,1.3,5,5,Rerun 4,4.4,8.0,378.0,4.4,24,980
+Yae Miko,5 Estrelas,2.5,1,4,Lançamento,2.5,0.0,0.0,4.4,24,980
+Yae Miko,5 Estrelas,2.5,2,4,Rerun 1,3.2,5.0,255.0,4.4,24,980
+Yae Miko,5 Estrelas,2.5,3,4,Rerun 2,3.7,4.0,168.0,4.4,24,980
+Yae Miko,5 Estrelas,2.5,4,4,Rerun 3,4.4,5.0,252.0,4.4,24,980
+Arataki Itto,5 Estrelas,2.3,1,4,Lançamento,2.3,0.0,0.0,4.5,23,958
+Arataki Itto,5 Estrelas,2.3,2,4,Rerun 1,2.7,3.0,168.0,4.5,23,958
+Arataki Itto,5 Estrelas,2.3,3,4,Rerun 2,3.3,4.0,147.0,4.5,23,958
+Arataki Itto,5 Estrelas,2.3,4,4,Rerun 3,4.5,10.0,441.0,4.5,23,958
+Wanderer,5 Estrelas,3.3,1,3,Lançamento,3.3,0.0,0.0,4.6,22,896
+Wanderer,5 Estrelas,3.3,2,3,Rerun 1,3.8,4.0,210.0,4.6,22,896
+Wanderer,5 Estrelas,3.3,3,3,Rerun 2,4.6,6.0,273.0,4.6,22,896
+Baizhu,5 Estrelas,3.6,1,3,Lançamento,3.6,0.0,0.0,4.6,22,896
+Baizhu,5 Estrelas,3.6,2,3,Rerun 1,4.2,4.0,168.0,4.6,22,896
+Baizhu,5 Estrelas,3.6,3,3,Rerun 2,4.6,3.0,168.0,4.6,22,896
+Alhaitham,5 Estrelas,3.4,1,3,Lançamento,3.4,0.0,0.0,4.7,21,874
+Alhaitham,5 Estrelas,3.4,2,3,Rerun 1,3.7,2.0,126.0,4.7,21,874
+Alhaitham,5 Estrelas,3.4,3,3,Rerun 2,4.7,8.0,336.0,4.7,21,874
+Nilou,5 Estrelas,3.1,1,3,Lançamento,3.1,0.0,0.0,4.8,20,832
+Nilou,5 Estrelas,3.1,2,3,Rerun 1,3.6,4.0,161.0,4.8,20,832
+Nilou,5 Estrelas,3.1,3,3,Rerun 2,4.8,10.0,441.0,4.8,20,832
+Kaedehara Kazuha,5 Estrelas,1.6,1,5,Lançamento,1.6,0.0,0.0,5.0,19,790
+Kaedehara Kazuha,5 Estrelas,1.6,2,5,Rerun 1,2.8,8.0,357.0,5.0,19,790
+Kaedehara Kazuha,5 Estrelas,1.6,3,5,Rerun 2,3.7,7.0,315.0,5.0,19,790
+Kaedehara Kazuha,5 Estrelas,1.6,4,5,Rerun 3,4.5,6.0,273.0,5.0,19,790
+Kaedehara Kazuha,5 Estrelas,1.6,5,5,Rerun 4,5.0,3.0,126.0,5.0,19,790
+Hu Tao,5 Estrelas,1.3,1,5,Lançamento,1.3,0.0,0.0,5.1,18,728
+Hu Tao,5 Estrelas,1.3,2,5,Rerun 1,2.2,5.0,231.0,5.1,18,728
+Hu Tao,5 Estrelas,1.3,3,5,Rerun 2,3.4,10.0,441.0,5.1,18,728
+Hu Tao,5 Estrelas,1.3,4,5,Rerun 3,4.1,5.0,210.0,5.1,18,728
+Hu Tao,5 Estrelas,1.3,5,5,Rerun 4,5.1,8.0,378.0,5.1,18,728
+Chiori,5 Estrelas,4.5,1,2,Lançamento,4.5,0.0,0.0,5.1,18,748
+Chiori,5 Estrelas,4.5,2,2,Rerun 1,5.1,4.0,189.0,5.1,18,748
+Lyney,5 Estrelas,4.0,1,3,Lançamento,4.0,0.0,0.0,5.2,17,706
+Lyney,5 Estrelas,4.0,2,3,Rerun 1,4.6,5.0,231.0,5.2,17,706
+Lyney,5 Estrelas,4.0,3,3,Rerun 2,5.2,4.0,189.0,5.2,17,706
+Clorinde,5 Estrelas,4.7,1,2,Lançamento,4.7,0.0,0.0,5.3,16,644
+Clorinde,5 Estrelas,4.7,2,2,Rerun 1,5.3,4.0,210.0,5.3,16,644
+Wriothesley,5 Estrelas,4.1,1,2,Lançamento,4.1,0.0,0.0,5.4,15,602
+Wriothesley,5 Estrelas,4.1,2,2,Rerun 1,5.4,11.0,483.0,5.4,15,602
+Sigewinne,5 Estrelas,4.7,1,2,Lançamento,4.7,0.0,0.0,5.4,15,622
+Sigewinne,5 Estrelas,4.7,2,2,Rerun 1,5.4,5.0,210.0,5.4,15,622
+Yumemizuki Mizuki,5 Estrelas,5.4,1,1,Lançamento,5.4,0.0,0.0,5.4,15,622
+Xianyun,5 Estrelas,4.4,1,2,Lançamento,4.4,0.0,0.0,5.5,14,580
+Xianyun,5 Estrelas,4.4,2,2,Rerun 1,5.5,9.0,399.0,5.5,14,580
+Navia,5 Estrelas,4.3,1,3,Lançamento,4.3,0.0,0.0,5.6,13,538
+Navia,5 Estrelas,4.3,2,3,Rerun 1,4.8,4.0,189.0,5.6,13,538
+Navia,5 Estrelas,4.3,3,3,Rerun 2,5.6,6.0,273.0,5.6,13,538
+Kinich,5 Estrelas,5.0,1,2,Lançamento,5.0,0.0,0.0,5.6,13,518
+Kinich,5 Estrelas,5.0,2,2,Rerun 1,5.6,5.0,231.0,5.6,13,518
+Shenhe,5 Estrelas,2.4,1,3,Lançamento,2.4,0.0,0.0,5.7,12,496
+Shenhe,5 Estrelas,2.4,2,3,Rerun 1,3.5,9.0,420.0,5.7,12,496
+Shenhe,5 Estrelas,2.4,3,3,Rerun 2,5.7,19.0,798.0,5.7,12,496
+Emilie,5 Estrelas,4.8,1,2,Lançamento,4.8,0.0,0.0,5.7,12,476
+Emilie,5 Estrelas,4.8,2,2,Rerun 1,5.7,7.0,315.0,5.7,12,476
+Mualani,5 Estrelas,5.0,1,2,Lançamento,5.0,0.0,0.0,5.8,11,434
+Mualani,5 Estrelas,5.0,2,2,Rerun 1,5.8,7.0,336.0,5.8,11,434
+Klee,5 Estrelas,1.0,1,6,Lançamento,1.0,0.0,0.0,6.0,10,244
+Klee,5 Estrelas,1.0,2,6,Rerun 1,1.6,5.0,210.0,6.0,10,244
+Klee,5 Estrelas,1.0,3,6,Rerun 2,2.8,8.0,378.0,6.0,10,244
+Klee,5 Estrelas,1.0,4,6,Rerun 3,3.8,8.0,336.0,6.0,10,244
+Klee,5 Estrelas,1.0,5,6,Rerun 4,4.5,5.0,231.0,6.0,10,244
+Klee,5 Estrelas,1.0,6,6,Rerun 5,6.0,12.0,693.0,6.0,10,244
+Albedo,5 Estrelas,1.2,1,5,Lançamento,1.2,0.0,0.0,6.0,10,244
+Albedo,5 Estrelas,1.2,2,5,Rerun 1,2.3,7.0,315.0,6.0,10,244
+Albedo,5 Estrelas,1.2,3,5,Rerun 2,3.1,6.0,304.0,6.0,10,244
+Albedo,5 Estrelas,1.2,4,5,Rerun 3,4.5,12.0,497.0,6.0,10,244
+Albedo,5 Estrelas,1.2,5,5,Rerun 4,6.0,12.0,693.0,6.0,10,244
+Eula,5 Estrelas,1.5,1,5,Lançamento,1.5,0.0,0.0,6.0,10,244
+Eula,5 Estrelas,1.5,2,5,Rerun 1,2.3,4.0,168.0,6.0,10,244
+Eula,5 Estrelas,1.5,3,5,Rerun 2,3.8,13.0,567.0,6.0,10,244
+Eula,5 Estrelas,1.5,4,5,Rerun 3,4.5,5.0,231.0,6.0,10,244
+Eula,5 Estrelas,1.5,5,5,Rerun 4,6.0,12.0,693.0,6.0,10,244
+Yelan,5 Estrelas,2.7,1,5,Lançamento,2.7,0.0,0.0,6.0,10,391
+Yelan,5 Estrelas,2.7,2,5,Rerun 1,3.4,5.0,231.0,6.0,10,391
+Yelan,5 Estrelas,2.7,3,5,Rerun 2,4.0,4.0,168.0,6.0,10,391
+Yelan,5 Estrelas,2.7,4,5,Rerun 3,4.8,7.0,336.0,6.0,10,391
+Yelan,5 Estrelas,2.7,5,5,Rerun 4,6.0,9.0,399.0,6.0,10,391
+Nahida,5 Estrelas,3.2,1,5,Lançamento,3.2,0.0,0.0,6.0,10,412
+Nahida,5 Estrelas,3.2,2,5,Rerun 1,3.6,3.0,144.0,6.0,10,412
+Nahida,5 Estrelas,3.2,3,5,Rerun 2,4.4,6.0,273.0,6.0,10,412
+Nahida,5 Estrelas,3.2,4,5,Rerun 3,5.1,5.0,252.0,6.0,10,412
+Nahida,5 Estrelas,3.2,5,5,Rerun 4,6.0,7.0,294.0,6.0,10,412
+Zhongli,5 Estrelas,1.1,1,7,Lançamento,1.1,0.0,0.0,6.1,9,350
+Zhongli,5 Estrelas,1.1,2,7,Rerun 1,1.5,3.0,126.0,6.1,9,350
+Zhongli,5 Estrelas,1.1,3,7,Rerun 2,2.4,5.0,252.0,6.1,9,350
+Zhongli,5 Estrelas,1.1,4,7,Rerun 3,3.0,4.0,189.0,6.1,9,350
+Zhongli,5 Estrelas,1.1,5,7,Rerun 4,4.0,8.0,361.0,6.1,9,350
+Zhongli,5 Estrelas,1.1,6,7,Rerun 5,5.2,10.0,441.0,6.1,9,350
+Zhongli,5 Estrelas,1.1,7,7,Rerun 6,6.1,7.0,315.0,6.1,9,350
+Venti,5 Estrelas,1.0,1,7,Lançamento,1.0,0.0,0.0,6.2,8,328
+Venti,5 Estrelas,1.0,2,7,Rerun 1,1.4,3.0,149.0,6.2,8,328
+Venti,5 Estrelas,1.0,3,7,Rerun 2,2.6,8.0,357.0,6.2,8,328
+Venti,5 Estrelas,1.0,4,7,Rerun 3,3.1,3.0,161.0,6.2,8,328
+Venti,5 Estrelas,1.0,5,7,Rerun 4,4.1,8.0,368.0,6.2,8,328
+Venti,5 Estrelas,1.0,6,7,Rerun 5,5.5,12.0,525.0,6.2,8,328
+Venti,5 Estrelas,1.0,7,7,Rerun 6,6.2,5.0,210.0,6.2,8,328
+Xilonen,5 Estrelas,5.1,1,3,Lançamento,5.1,0.0,0.0,6.2,8,308
+Xilonen,5 Estrelas,5.1,2,3,Rerun 1,5.5,3.0,168.0,6.2,8,308
+Xilonen,5 Estrelas,5.1,3,3,Rerun 2,6.2,5.0,231.0,6.2,8,308
+Varesa,5 Estrelas,5.5,1,2,Lançamento,5.5,0.0,0.0,6.2,8,308
+Varesa,5 Estrelas,5.5,2,2,Rerun 1,6.2,5.0,252.0,6.2,8,308
+Neuvillette,5 Estrelas,4.1,1,4,Lançamento,4.1,0.0,0.0,6.3,7,266
+Neuvillette,5 Estrelas,4.1,2,4,Rerun 1,4.5,3.0,168.0,6.3,7,266
+Neuvillette,5 Estrelas,4.1,3,4,Rerun 2,5.2,5.0,231.0,6.3,7,266
+Neuvillette,5 Estrelas,4.1,4,4,Rerun 3,6.3,9.0,399.0,6.3,7,266
+Zibai,5 Estrelas,6.3,1,1,Lançamento,6.3,0.0,0.0,6.3,7,266
+Varka,5 Estrelas,6.4,1,1,Lançamento,6.4,0.0,0.0,6.4,6,244
+Chasca,5 Estrelas,5.2,1,3,Lançamento,5.2,0.0,0.0,6.5,5,202
+Chasca,5 Estrelas,5.2,2,3,Rerun 1,5.8,5.0,252.0,6.5,5,202
+Chasca,5 Estrelas,5.2,3,3,Rerun 2,6.5,5.0,210.0,6.5,5,202
+Lauma,5 Estrelas,6.0,1,2,Lançamento,6.0,0.0,0.0,6.5,5,182
+Lauma,5 Estrelas,6.0,2,2,Rerun 1,6.5,4.0,210.0,6.5,5,182
+Nefer,5 Estrelas,6.1,1,2,Lançamento,6.1,0.0,0.0,6.5,5,182
+Nefer,5 Estrelas,6.1,2,2,Rerun 1,6.5,3.0,168.0,6.5,5,182
+Linnea,5 Estrelas,6.5,1,1,Lançamento,6.5,0.0,0.0,6.5,5,202
+Mavuika,5 Estrelas,5.3,1,3,Lançamento,5.3,0.0,0.0,6.6,4,140
+Mavuika,5 Estrelas,5.3,2,3,Rerun 1,5.7,3.0,168.0,6.6,4,140
+Mavuika,5 Estrelas,5.3,3,3,Rerun 2,6.6,7.0,315.0,6.6,4,140
+Durin,5 Estrelas,6.2,1,2,Lançamento,6.2,0.0,0.0,6.6,4,160
+Durin,5 Estrelas,6.2,2,2,Rerun 1,6.6,3.0,147.0,6.6,4,160
+Nicole,5 Estrelas,6.6,1,1,Lançamento,6.6,0.0,0.0,6.6,4,160
+Lohen,5 Estrelas,6.6,1,1,Lançamento,6.6,0.0,0.0,6.6,4,140
+Raiden Shogun,5 Estrelas,2.1,1,7,Lançamento,2.1,0.0,0.0,6.7,3,98
+Raiden Shogun,5 Estrelas,2.1,2,7,Rerun 1,2.5,3.0,168.0,6.7,3,98
+Raiden Shogun,5 Estrelas,2.1,3,7,Rerun 2,3.3,6.0,273.0,6.7,3,98
+Raiden Shogun,5 Estrelas,2.1,4,7,Rerun 3,4.3,8.0,357.0,6.7,3,98
+Raiden Shogun,5 Estrelas,2.1,5,7,Rerun 4,5.0,5.0,231.0,6.7,3,98
+Raiden Shogun,5 Estrelas,2.1,6,7,Rerun 5,5.6,5.0,231.0,6.7,3,98
+Raiden Shogun,5 Estrelas,2.1,7,7,Rerun 6,6.7,9.0,399.0,6.7,3,98
+Citlali,5 Estrelas,5.3,1,3,Lançamento,5.3,0.0,0.0,6.7,3,118
+Citlali,5 Estrelas,5.3,2,3,Rerun 1,5.8,4.0,189.0,6.7,3,118
+Citlali,5 Estrelas,5.3,3,3,Rerun 2,6.7,7.0,315.0,6.7,3,118
+Columbina,5 Estrelas,6.3,1,2,Lançamento,6.3,0.0,0.0,6.7,3,98
+Columbina,5 Estrelas,6.3,2,2,Rerun 1,6.7,3.0,168.0,6.7,3,98
+Sandrone,5 Estrelas,6.7,1,1,Lançamento,6.7,0.0,0.0,6.7,3,118
+Arlecchino,5 Estrelas,4.6,1,4,Lançamento,4.6,0.0,0.0,7.0,2,76
+Arlecchino,5 Estrelas,4.6,2,4,Rerun 1,5.3,5.0,252.0,7.0,2,76
+Arlecchino,5 Estrelas,4.6,3,4,Rerun 2,6.1,6.0,273.0,7.0,2,76
+Arlecchino,5 Estrelas,4.6,4,4,Rerun 3,7.0,,,7.0,2,76
+Ineffa,5 Estrelas,5.8,1,3,Lançamento,5.8,0.0,0.0,7.0,2,56
+Ineffa,5 Estrelas,5.8,2,3,Rerun 1,6.3,3.0,147.0,7.0,2,56
+Ineffa,5 Estrelas,5.8,3,3,Rerun 2,7.0,,,7.0,2,56
+Flins,5 Estrelas,6.0,1,3,Lançamento,6.0,0.0,0.0,7.0,2,56
+Flins,5 Estrelas,6.0,2,3,Rerun 1,6.4,3.0,126.0,7.0,2,56
+Flins,5 Estrelas,6.0,3,3,Rerun 2,7.0,,,7.0,2,56
+Odette,5 Estrelas,7.0,1,1,Lançamento,7.0,0.0,0.0,7.0,2,76
+Escoffier,5 Estrelas,5.6,1,3,Lançamento,5.6,0.0,0.0,7.1,1,14
+Escoffier,5 Estrelas,5.6,2,3,Rerun 1,6.4,6.0,294.0,7.1,1,14
+Escoffier,5 Estrelas,5.6,3,3,Rerun 2,7.1,,,7.1,1,14
+Skirk,5 Estrelas,5.7,1,3,Lançamento,5.7,0.0,0.0,7.1,1,14
+Skirk,5 Estrelas,5.7,2,3,Rerun 1,6.4,5.0,252.0,7.1,1,14
+Skirk,5 Estrelas,5.7,3,3,Rerun 2,7.1,,,7.1,1,14
+Vesna,5 Estrelas,7.1,1,1,Lançamento,7.1,0.0,0.0,7.1,1,34
+Vodyanitsa,5 Estrelas,7.1,1,1,Lançamento,7.1,0.0,0.0,7.1,1,34
+Furina,5 Estrelas,4.2,1,5,Lançamento,4.2,0.0,0.0,7.2,0,-7
+Furina,5 Estrelas,4.2,2,5,Rerun 1,4.7,4.0,210.0,7.2,0,-7
+Furina,5 Estrelas,4.2,3,5,Rerun 2,5.4,5.0,231.0,7.2,0,-7
+Furina,5 Estrelas,4.2,4,5,Rerun 3,6.1,5.0,210.0,7.2,0,-7
+Furina,5 Estrelas,4.2,5,5,Rerun 4,7.2,,,7.2,0,-7
+Mitya,4 Estrelas,7.2,1,1,Lançamento,7.2,0.0,0.0,7.2,0,-7
+Ningguang,4 Estrelas,1.1,1,9,Lançamento,1.1,0.0,0.0,4.8,20,832
+Ningguang,4 Estrelas,1.1,2,9,Rerun 1,1.3,1.0,78.0,4.8,20,832
+Ningguang,4 Estrelas,1.1,3,9,Rerun 2,2.0,,,4.8,20,832
+Ningguang,4 Estrelas,1.1,4,9,Rerun 3,2.2,,,4.8,20,832
+Ningguang,4 Estrelas,1.1,5,9,Rerun 4,2.4,1.0,63.0,4.8,20,832
+Ningguang,4 Estrelas,1.1,6,9,Rerun 5,2.8,3.0,168.0,4.8,20,832
+Ningguang,4 Estrelas,1.1,7,9,Rerun 6,3.4,4.0,189.0,4.8,20,832
+Ningguang,4 Estrelas,1.1,8,9,Rerun 7,4.4,8.0,357.0,4.8,20,832
+Ningguang,4 Estrelas,1.1,9,9,Rerun 8,4.8,3.0,126.0,4.8,20,832
+Xinyan,4 Estrelas,1.1,1,9,Lançamento,1.1,0.0,0.0,5.0,19,790
+Xinyan,4 Estrelas,1.1,2,9,Rerun 1,1.3,,,5.0,19,790
+Xinyan,4 Estrelas,1.1,3,9,Rerun 2,1.5,,,5.0,19,790
+Xinyan,4 Estrelas,1.1,4,9,Rerun 3,2.0,1.0,63.0,5.0,19,790
+Xinyan,4 Estrelas,1.1,5,9,Rerun 4,2.5,,,5.0,19,790
+Xinyan,4 Estrelas,1.1,6,9,Rerun 5,2.8,2.0,126.0,5.0,19,790
+Xinyan,4 Estrelas,1.1,7,9,Rerun 6,3.4,4.0,147.0,5.0,19,790
+Xinyan,4 Estrelas,1.1,8,9,Rerun 7,4.4,8.0,378.0,5.0,19,790
+Xinyan,4 Estrelas,1.1,9,9,Rerun 8,5.0,4.0,168.0,5.0,19,790
+Shikanoin Heizou,4 Estrelas,2.8,1,4,Lançamento,2.8,0.0,0.0,5.2,17,686
+Shikanoin Heizou,4 Estrelas,2.8,2,4,Rerun 1,3.2,2.0,108.0,5.2,17,686
+Shikanoin Heizou,4 Estrelas,2.8,3,4,Rerun 2,3.7,4.0,189.0,5.2,17,686
+Shikanoin Heizou,4 Estrelas,2.8,4,4,Rerun 3,5.2,12.0,525.0,5.2,17,686
+Kachina,4 Estrelas,5.0,1,2,Lançamento,5.0,0.0,0.0,5.3,16,664
+Kachina,4 Estrelas,5.0,2,2,Rerun 1,5.3,2.0,105.0,5.3,16,664
+Sayu,4 Estrelas,2.0,1,7,Lançamento,2.0,0.0,0.0,5.4,15,622
+Sayu,4 Estrelas,2.0,2,7,Rerun 1,2.2,1.0,63.0,5.4,15,622
+Sayu,4 Estrelas,2.0,3,7,Rerun 2,2.6,3.0,147.0,5.4,15,622
+Sayu,4 Estrelas,2.0,4,7,Rerun 3,3.1,,,5.4,15,622
+Sayu,4 Estrelas,2.0,5,7,Rerun 4,3.3,1.0,74.0,5.4,15,622
+Sayu,4 Estrelas,2.0,6,7,Rerun 5,4.0,5.0,231.0,5.4,15,622
+Sayu,4 Estrelas,2.0,7,7,Rerun 6,5.4,12.0,504.0,5.4,15,622
+Yanfei,4 Estrelas,1.5,1,10,Lançamento,1.5,0.0,0.0,5.5,14,560
+Yanfei,4 Estrelas,1.5,2,10,Rerun 1,2.0,,,5.5,14,560
+Yanfei,4 Estrelas,1.5,3,10,Rerun 2,2.2,,,5.5,14,560
+Yanfei,4 Estrelas,1.5,4,10,Rerun 3,2.4,,,5.5,14,560
+Yanfei,4 Estrelas,1.5,5,10,Rerun 4,2.7,2.0,104.0,5.5,14,560
+Yanfei,4 Estrelas,1.5,6,10,Rerun 5,3.3,4.0,168.0,5.5,14,560
+Yanfei,4 Estrelas,1.5,7,10,Rerun 6,3.8,4.0,210.0,5.5,14,560
+Yanfei,4 Estrelas,1.5,8,10,Rerun 7,4.5,,,5.5,14,560
+Yanfei,4 Estrelas,1.5,9,10,Rerun 8,4.8,2.0,105.0,5.5,14,560
+Yanfei,4 Estrelas,1.5,10,10,Rerun 9,5.5,5.0,231.0,5.5,14,560
+Kujou Sara,4 Estrelas,2.1,1,6,Lançamento,2.1,0.0,0.0,5.6,13,518
+Kujou Sara,4 Estrelas,2.1,2,6,Rerun 1,2.5,3.0,168.0,5.6,13,518
+Kujou Sara,4 Estrelas,2.1,3,6,Rerun 2,3.3,6.0,273.0,5.6,13,518
+Kujou Sara,4 Estrelas,2.1,4,6,Rerun 3,4.3,8.0,357.0,5.6,13,518
+Kujou Sara,4 Estrelas,2.1,5,6,Rerun 4,5.0,5.0,231.0,5.6,13,518
+Kujou Sara,4 Estrelas,2.1,6,6,Rerun 5,5.6,5.0,231.0,5.6,13,518
+Thoma,4 Estrelas,2.2,1,9,Lançamento,2.2,0.0,0.0,5.6,13,518
+Thoma,4 Estrelas,2.2,2,9,Rerun 1,2.5,,,5.6,13,518
+Thoma,4 Estrelas,2.2,3,9,Rerun 2,2.8,,,5.6,13,518
+Thoma,4 Estrelas,2.2,4,9,Rerun 3,3.2,2.0,108.0,5.6,13,518
+Thoma,4 Estrelas,2.2,5,9,Rerun 4,3.8,,,5.6,13,518
+Thoma,4 Estrelas,2.2,6,9,Rerun 5,4.1,1.0,84.0,5.6,13,518
+Thoma,4 Estrelas,2.2,7,9,Rerun 6,4.7,,,5.6,13,518
+Thoma,4 Estrelas,2.2,8,9,Rerun 7,5.0,1.0,84.0,5.6,13,518
+Thoma,4 Estrelas,2.2,9,9,Rerun 8,5.6,5.0,231.0,5.6,13,518
+Layla,4 Estrelas,3.2,1,4,Lançamento,3.2,0.0,0.0,5.6,13,538
+Layla,4 Estrelas,3.2,2,4,Rerun 1,3.6,3.0,126.0,5.6,13,538
+Layla,4 Estrelas,3.2,3,4,Rerun 2,4.6,8.0,378.0,5.6,13,538
+Layla,4 Estrelas,3.2,4,4,Rerun 3,5.6,8.0,336.0,5.6,13,538
+Kuki Shinobu,4 Estrelas,2.7,1,6,Lançamento,2.7,0.0,0.0,6.0,10,412
+Kuki Shinobu,4 Estrelas,2.7,2,6,Rerun 1,3.1,2.0,77.0,6.0,10,412
+Kuki Shinobu,4 Estrelas,2.7,3,6,Rerun 2,3.6,4.0,179.0,6.0,10,412
+Kuki Shinobu,4 Estrelas,2.7,4,6,Rerun 3,4.2,4.0,210.0,6.0,10,412
+Kuki Shinobu,4 Estrelas,2.7,5,6,Rerun 4,5.1,7.0,315.0,6.0,10,412
+Kuki Shinobu,4 Estrelas,2.7,6,6,Rerun 5,6.0,7.0,294.0,6.0,10,412
+Dori,4 Estrelas,3.0,1,6,Lançamento,3.0,0.0,0.0,6.0,10,391
+Dori,4 Estrelas,3.0,2,6,Rerun 1,3.6,5.0,196.0,6.0,10,391
+Dori,4 Estrelas,3.0,3,6,Rerun 2,4.1,3.0,168.0,6.0,10,391
+Dori,4 Estrelas,3.0,4,6,Rerun 3,4.5,3.0,126.0,6.0,10,391
+Dori,4 Estrelas,3.0,5,6,Rerun 4,5.1,4.0,189.0,6.0,10,391
+Dori,4 Estrelas,3.0,6,6,Rerun 5,6.0,7.0,336.0,6.0,10,391
+Kaveh,4 Estrelas,3.6,1,3,Lançamento,3.6,0.0,0.0,6.0,10,412
+Kaveh,4 Estrelas,3.6,2,3,Rerun 1,4.8,10.0,420.0,6.0,10,412
+Kaveh,4 Estrelas,3.6,3,3,Rerun 2,6.0,9.0,399.0,6.0,10,412
+Yun Jin,4 Estrelas,2.4,1,7,Lançamento,2.4,0.0,0.0,6.1,9,350
+Yun Jin,4 Estrelas,2.4,2,7,Rerun 1,2.6,,,6.1,9,350
+Yun Jin,4 Estrelas,2.4,3,7,Rerun 2,2.8,1.0,105.0,6.1,9,350
+Yun Jin,4 Estrelas,2.4,4,7,Rerun 3,3.4,,,6.1,9,350
+Yun Jin,4 Estrelas,2.4,5,7,Rerun 4,3.7,2.0,105.0,6.1,9,350
+Yun Jin,4 Estrelas,2.4,6,7,Rerun 5,4.5,6.0,273.0,6.1,9,350
+Yun Jin,4 Estrelas,2.4,7,7,Rerun 6,6.1,13.0,588.0,6.1,9,350
+Collei,4 Estrelas,3.0,1,5,Lançamento,3.0,0.0,0.0,6.1,9,370
+Collei,4 Estrelas,3.0,2,5,Rerun 1,3.5,4.0,172.0,6.1,9,370
+Collei,4 Estrelas,3.0,3,5,Rerun 2,4.2,5.0,231.0,6.1,9,370
+Collei,4 Estrelas,3.0,4,5,Rerun 3,5.1,7.0,315.0,6.1,9,370
+Collei,4 Estrelas,3.0,5,5,Rerun 4,6.1,8.0,357.0,6.1,9,370
+Yaoyao,4 Estrelas,3.4,1,6,Lançamento,3.4,0.0,0.0,6.1,9,370
+Yaoyao,4 Estrelas,3.4,2,6,Rerun 1,3.7,2.0,126.0,6.1,9,370
+Yaoyao,4 Estrelas,3.4,3,6,Rerun 2,4.4,5.0,231.0,6.1,9,370
+Yaoyao,4 Estrelas,3.4,4,6,Rerun 3,5.2,6.0,273.0,6.1,9,370
+Yaoyao,4 Estrelas,3.4,5,6,Rerun 4,5.7,,,6.1,9,370
+Yaoyao,4 Estrelas,3.4,6,6,Rerun 5,6.1,2.0,84.0,6.1,9,370
+Chevreuse,4 Estrelas,4.3,1,5,Lançamento,4.3,0.0,0.0,6.2,8,308
+Chevreuse,4 Estrelas,4.3,2,5,Rerun 1,5.0,,,6.2,8,308
+Chevreuse,4 Estrelas,4.3,3,5,Rerun 2,5.3,,,6.2,8,308
+Chevreuse,4 Estrelas,4.3,4,5,Rerun 3,5.5,1.0,42.0,6.2,8,308
+Chevreuse,4 Estrelas,4.3,5,5,Rerun 4,6.2,5.0,252.0,6.2,8,308
+Gaming,4 Estrelas,4.4,1,4,Lançamento,4.4,0.0,0.0,6.2,8,308
+Gaming,4 Estrelas,4.4,2,4,Rerun 1,4.7,2.0,126.0,6.2,8,308
+Gaming,4 Estrelas,4.4,3,4,Rerun 2,5.5,6.0,252.0,6.2,8,308
+Gaming,4 Estrelas,4.4,4,4,Rerun 3,6.2,5.0,252.0,6.2,8,308
+Gorou,4 Estrelas,2.3,1,6,Lançamento,2.3,0.0,0.0,6.3,7,266
+Gorou,4 Estrelas,2.3,2,6,Rerun 1,2.7,3.0,168.0,6.3,7,266
+Gorou,4 Estrelas,2.3,3,6,Rerun 2,3.3,4.0,147.0,6.3,7,266
+Gorou,4 Estrelas,2.3,4,6,Rerun 3,4.5,10.0,441.0,6.3,7,266
+Gorou,4 Estrelas,2.3,5,6,Rerun 4,5.4,7.0,315.0,6.3,7,266
+Gorou,4 Estrelas,2.3,6,6,Rerun 5,6.3,7.0,336.0,6.3,7,266
+Ifa,4 Estrelas,5.6,1,3,Lançamento,5.6,0.0,0.0,6.3,7,286
+Ifa,4 Estrelas,5.6,2,3,Rerun 1,5.8,1.0,84.0,6.3,7,286
+Ifa,4 Estrelas,5.6,3,3,Rerun 2,6.3,3.0,126.0,6.3,7,286
+Xingqiu,4 Estrelas,1.0,1,14,Lançamento,1.0,0.0,0.0,6.5,5,182
+Xingqiu,4 Estrelas,1.0,2,14,Rerun 1,1.2,,,6.5,5,182
+Xingqiu,4 Estrelas,1.0,3,14,Rerun 2,1.3,,,6.5,5,182
+Xingqiu,4 Estrelas,1.0,4,14,Rerun 3,1.5,,,6.5,5,182
+Xingqiu,4 Estrelas,1.0,5,14,Rerun 4,2.1,,,6.5,5,182
+Xingqiu,4 Estrelas,1.0,6,14,Rerun 5,2.4,2.0,105.0,6.5,5,182
+Xingqiu,4 Estrelas,1.0,7,14,Rerun 6,3.0,4.0,206.0,6.5,5,182
+Xingqiu,4 Estrelas,1.0,8,14,Rerun 7,3.4,3.0,133.0,6.5,5,182
+Xingqiu,4 Estrelas,1.0,9,14,Rerun 8,4.1,5.0,210.0,6.5,5,182
+Xingqiu,4 Estrelas,1.0,10,14,Rerun 9,4.5,3.0,168.0,6.5,5,182
+Xingqiu,4 Estrelas,1.0,11,14,Rerun 10,5.1,4.0,189.0,6.5,5,182
+Xingqiu,4 Estrelas,1.0,12,14,Rerun 11,5.8,,,6.5,5,182
+Xingqiu,4 Estrelas,1.0,13,14,Rerun 12,6.1,1.0,63.0,6.5,5,182
+Xingqiu,4 Estrelas,1.0,14,14,Rerun 13,6.5,3.0,168.0,6.5,5,182
+Kirara,4 Estrelas,3.7,1,4,Lançamento,3.7,0.0,0.0,6.5,5,182
+Kirara,4 Estrelas,3.7,2,4,Rerun 1,4.2,3.0,168.0,6.5,5,182
+Kirara,4 Estrelas,3.7,3,4,Rerun 2,4.8,5.0,210.0,6.5,5,182
+Kirara,4 Estrelas,3.7,4,4,Rerun 3,6.5,14.0,630.0,6.5,5,182
+Illuga,4 Estrelas,6.3,1,2,Lançamento,6.3,0.0,0.0,6.5,5,202
+Illuga,4 Estrelas,6.3,2,2,Rerun 1,6.5,1.0,42.0,6.5,5,202
+Xiangling,4 Estrelas,1.0,1,15,Lançamento,1.0,0.0,0.0,6.6,4,140
+Xiangling,4 Estrelas,1.0,2,15,Rerun 1,1.2,,,6.6,4,140
+Xiangling,4 Estrelas,1.0,3,15,Rerun 2,1.3,0.0,28.0,6.6,4,140
+Xiangling,4 Estrelas,1.0,4,15,Rerun 3,2.1,,,6.6,4,140
+Xiangling,4 Estrelas,1.0,5,15,Rerun 4,2.3,,,6.6,4,140
+Xiangling,4 Estrelas,1.0,6,15,Rerun 5,2.6,2.0,84.0,6.6,4,140
+Xiangling,4 Estrelas,1.0,7,15,Rerun 6,3.1,3.0,178.0,6.6,4,140
+Xiangling,4 Estrelas,1.0,8,15,Rerun 7,3.7,5.0,224.0,6.6,4,140
+Xiangling,4 Estrelas,1.0,9,15,Rerun 8,4.2,3.0,147.0,6.6,4,140
+Xiangling,4 Estrelas,1.0,10,15,Rerun 9,4.6,,,6.6,4,140
+Xiangling,4 Estrelas,1.0,11,15,Rerun 10,4.8,1.0,84.0,6.6,4,140
+Xiangling,4 Estrelas,1.0,12,15,Rerun 11,5.4,,,6.6,4,140
+Xiangling,4 Estrelas,1.0,13,15,Rerun 12,5.7,2.0,126.0,6.6,4,140
+Xiangling,4 Estrelas,1.0,14,15,Rerun 13,6.4,,,6.6,4,140
+Xiangling,4 Estrelas,1.0,15,15,Rerun 14,6.6,1.0,84.0,6.6,4,140
+Prune,4 Estrelas,6.6,1,1,Lançamento,6.6,0.0,0.0,6.6,4,160
+Barbara,4 Estrelas,1.0,1,13,Lançamento,1.0,0.0,0.0,6.7,3,118
+Barbara,4 Estrelas,1.0,2,13,Rerun 1,1.3,,,6.7,3,118
+Barbara,4 Estrelas,1.0,3,13,Rerun 2,1.4,,,6.7,3,118
+Barbara,4 Estrelas,1.0,4,13,Rerun 3,1.6,1.0,42.0,6.7,3,118
+Barbara,4 Estrelas,1.0,5,13,Rerun 4,2.3,3.0,168.0,6.7,3,118
+Barbara,4 Estrelas,1.0,6,13,Rerun 5,2.7,,,6.7,3,118
+Barbara,4 Estrelas,1.0,7,13,Rerun 6,3.1,2.0,115.0,6.7,3,118
+Barbara,4 Estrelas,1.0,8,13,Rerun 7,3.5,3.0,119.0,6.7,3,118
+Barbara,4 Estrelas,1.0,9,13,Rerun 8,4.0,3.0,147.0,6.7,3,118
+Barbara,4 Estrelas,1.0,10,13,Rerun 9,4.5,4.0,210.0,6.7,3,118
+Barbara,4 Estrelas,1.0,11,13,Rerun 10,5.2,5.0,210.0,6.7,3,118
+Barbara,4 Estrelas,1.0,12,13,Rerun 11,6.0,6.0,273.0,6.7,3,118
+Barbara,4 Estrelas,1.0,13,13,Rerun 12,6.7,6.0,273.0,6.7,3,118
+Fischl,4 Estrelas,1.0,1,15,Lançamento,1.0,0.0,0.0,6.7,3,118
+Fischl,4 Estrelas,1.0,2,15,Rerun 1,1.2,,,6.7,3,118
+Fischl,4 Estrelas,1.0,3,15,Rerun 2,1.4,,,6.7,3,118
+Fischl,4 Estrelas,1.0,4,15,Rerun 3,1.6,1.0,42.0,6.7,3,118
+Fischl,4 Estrelas,1.0,5,15,Rerun 4,2.5,5.0,231.0,6.7,3,118
+Fischl,4 Estrelas,1.0,6,15,Rerun 5,3.0,3.0,168.0,6.7,3,118
+Fischl,4 Estrelas,1.0,7,15,Rerun 6,3.6,5.0,235.0,6.7,3,118
+Fischl,4 Estrelas,1.0,8,15,Rerun 7,4.1,3.0,126.0,6.7,3,118
+Fischl,4 Estrelas,1.0,9,15,Rerun 8,4.5,3.0,147.0,6.7,3,118
+Fischl,4 Estrelas,1.0,10,15,Rerun 9,5.2,5.0,252.0,6.7,3,118
+Fischl,4 Estrelas,1.0,11,15,Rerun 10,5.8,,,6.7,3,118
+Fischl,4 Estrelas,1.0,12,15,Rerun 11,6.0,,,6.7,3,118
+Fischl,4 Estrelas,1.0,13,15,Rerun 12,6.3,,,6.7,3,118
+Fischl,4 Estrelas,1.0,14,15,Rerun 13,6.6,,,6.7,3,118
+Fischl,4 Estrelas,1.0,15,15,Rerun 14,6.7,0.0,21.0,6.7,3,118
+Noelle,4 Estrelas,1.0,1,14,Lançamento,1.0,0.0,0.0,6.7,3,118
+Noelle,4 Estrelas,1.0,2,14,Rerun 1,1.2,,,6.7,3,118
+Noelle,4 Estrelas,1.0,3,14,Rerun 2,1.4,,,6.7,3,118
+Noelle,4 Estrelas,1.0,4,14,Rerun 3,1.5,0.0,21.0,6.7,3,118
+Noelle,4 Estrelas,1.0,5,14,Rerun 4,2.3,4.0,189.0,6.7,3,118
+Noelle,4 Estrelas,1.0,6,14,Rerun 5,2.7,3.0,167.0,6.7,3,118
+Noelle,4 Estrelas,1.0,7,14,Rerun 6,3.2,3.0,133.0,6.7,3,118
+Noelle,4 Estrelas,1.0,8,14,Rerun 7,4.0,6.0,291.0,6.7,3,118
+Noelle,4 Estrelas,1.0,9,14,Rerun 8,4.4,,,6.7,3,118
+Noelle,4 Estrelas,1.0,10,14,Rerun 9,4.5,,,6.7,3,118
+Noelle,4 Estrelas,1.0,11,14,Rerun 10,4.7,1.0,84.0,6.7,3,118
+Noelle,4 Estrelas,1.0,12,14,Rerun 11,6.0,10.0,588.0,6.7,3,118
+Noelle,4 Estrelas,1.0,13,14,Rerun 12,6.5,,,6.7,3,118
+Noelle,4 Estrelas,1.0,14,14,Rerun 13,6.7,1.0,63.0,6.7,3,118
+Beidou,4 Estrelas,1.1,1,11,Lançamento,1.1,0.0,0.0,6.7,3,118
+Beidou,4 Estrelas,1.1,2,11,Rerun 1,1.3,,,6.7,3,118
+Beidou,4 Estrelas,1.1,3,11,Rerun 2,1.5,,,6.7,3,118
+Beidou,4 Estrelas,1.1,4,11,Rerun 3,2.1,,,6.7,3,118
+Beidou,4 Estrelas,1.1,5,11,Rerun 4,2.4,2.0,105.0,6.7,3,118
+Beidou,4 Estrelas,1.1,6,11,Rerun 5,3.1,,,6.7,3,118
+Beidou,4 Estrelas,1.1,7,11,Rerun 6,3.4,2.0,98.0,6.7,3,118
+Beidou,4 Estrelas,1.1,8,11,Rerun 7,4.2,6.0,252.0,6.7,3,118
+Beidou,4 Estrelas,1.1,9,11,Rerun 8,4.6,3.0,168.0,6.7,3,118
+Beidou,4 Estrelas,1.1,10,11,Rerun 9,5.5,7.0,315.0,6.7,3,118
+Beidou,4 Estrelas,1.1,11,11,Rerun 10,6.7,10.0,420.0,6.7,3,118
+Razor,4 Estrelas,1.1,1,11,Lançamento,1.1,0.0,0.0,6.7,3,118
+Razor,4 Estrelas,1.1,2,11,Rerun 1,1.4,,,6.7,3,118
+Razor,4 Estrelas,1.1,3,11,Rerun 2,1.6,1.0,84.0,6.7,3,118
+Razor,4 Estrelas,1.1,4,11,Rerun 3,2.6,6.0,273.0,6.7,3,118
+Razor,4 Estrelas,1.1,5,11,Rerun 4,3.2,4.0,155.0,6.7,3,118
+Razor,4 Estrelas,1.1,6,11,Rerun 5,3.8,5.0,228.0,6.7,3,118
+Razor,4 Estrelas,1.1,7,11,Rerun 6,4.5,,,6.7,3,118
+Razor,4 Estrelas,1.1,8,11,Rerun 7,4.8,2.0,126.0,6.7,3,118
+Razor,4 Estrelas,1.1,9,11,Rerun 8,6.0,9.0,546.0,6.7,3,118
+Razor,4 Estrelas,1.1,10,11,Rerun 9,6.6,,,6.7,3,118
+Razor,4 Estrelas,1.1,11,11,Rerun 10,6.7,0.0,21.0,6.7,3,118
+Bennett,4 Estrelas,1.2,1,20,Lançamento,1.2,0.0,0.0,6.7,3,118
+Bennett,4 Estrelas,1.2,2,20,Rerun 1,1.3,,,6.7,3,118
+Bennett,4 Estrelas,1.2,3,20,Rerun 2,1.6,2.0,119.0,6.7,3,118
+Bennett,4 Estrelas,1.2,4,20,Rerun 3,2.3,,,6.7,3,118
+Bennett,4 Estrelas,1.2,5,20,Rerun 4,2.5,,,6.7,3,118
+Bennett,4 Estrelas,1.2,6,20,Rerun 5,2.8,,,6.7,3,118
+Bennett,4 Estrelas,1.2,7,20,Rerun 6,3.2,,,6.7,3,118
+Bennett,4 Estrelas,1.2,8,20,Rerun 7,3.5,2.0,102.0,6.7,3,118
+Bennett,4 Estrelas,1.2,9,20,Rerun 8,4.0,,,6.7,3,118
+Bennett,4 Estrelas,1.2,10,20,Rerun 9,4.3,,,6.7,3,118
+Bennett,4 Estrelas,1.2,11,20,Rerun 10,4.5,,,6.7,3,118
+Bennett,4 Estrelas,1.2,12,20,Rerun 11,4.7,,,6.7,3,118
+Bennett,4 Estrelas,1.2,13,20,Rerun 12,5.0,,,6.7,3,118
+Bennett,4 Estrelas,1.2,14,20,Rerun 13,5.3,2.0,105.0,6.7,3,118
+Bennett,4 Estrelas,1.2,15,20,Rerun 14,5.8,,,6.7,3,118
+Bennett,4 Estrelas,1.2,16,20,Rerun 15,6.0,,,6.7,3,118
+Bennett,4 Estrelas,1.2,17,20,Rerun 16,6.2,,,6.7,3,118
+Bennett,4 Estrelas,1.2,18,20,Rerun 17,6.4,,,6.7,3,118
+Bennett,4 Estrelas,1.2,19,20,Rerun 18,6.6,,,6.7,3,118
+Bennett,4 Estrelas,1.2,20,20,Rerun 19,6.7,0.0,0.0,6.7,3,118
+Freminet,4 Estrelas,4.0,1,3,Lançamento,4.0,0.0,0.0,6.7,3,118
+Freminet,4 Estrelas,4.0,2,3,Rerun 1,4.6,5.0,210.0,6.7,3,118
+Freminet,4 Estrelas,4.0,3,3,Rerun 2,6.7,18.0,777.0,6.7,3,118
+Sethos,4 Estrelas,4.7,1,5,Lançamento,4.7,0.0,0.0,6.7,3,98
+Sethos,4 Estrelas,4.7,2,5,Rerun 1,5.1,2.0,126.0,6.7,3,98
+Sethos,4 Estrelas,4.7,3,5,Rerun 2,5.8,6.0,252.0,6.7,3,98
+Sethos,4 Estrelas,4.7,4,5,Rerun 3,6.3,3.0,147.0,6.7,3,98
+Sethos,4 Estrelas,4.7,5,5,Rerun 4,6.7,3.0,168.0,6.7,3,98
+Ororon,4 Estrelas,5.2,1,4,Lançamento,5.2,0.0,0.0,6.7,3,98
+Ororon,4 Estrelas,5.2,2,4,Rerun 1,5.6,,,6.7,3,98
+Ororon,4 Estrelas,5.2,3,4,Rerun 2,5.8,1.0,84.0,6.7,3,98
+Ororon,4 Estrelas,5.2,4,4,Rerun 3,6.7,7.0,315.0,6.7,3,98
+Jahoda,4 Estrelas,6.2,1,3,Lançamento,6.2,0.0,0.0,6.7,3,98
+Jahoda,4 Estrelas,6.2,2,3,Rerun 1,6.5,,,6.7,3,98
+Jahoda,4 Estrelas,6.2,3,3,Rerun 2,6.7,1.0,63.0,6.7,3,98
+Sucrose,4 Estrelas,1.0,1,15,Lançamento,1.0,0.0,0.0,7.0,2,76
+Sucrose,4 Estrelas,1.0,2,15,Rerun 1,1.2,,,7.0,2,76
+Sucrose,4 Estrelas,1.0,3,15,Rerun 2,1.4,,,7.0,2,76
+Sucrose,4 Estrelas,1.0,4,15,Rerun 3,1.6,,,7.0,2,76
+Sucrose,4 Estrelas,1.0,5,15,Rerun 4,2.1,1.0,63.0,7.0,2,76
+Sucrose,4 Estrelas,1.0,6,15,Rerun 5,2.6,,,7.0,2,76
+Sucrose,4 Estrelas,1.0,7,15,Rerun 6,3.0,2.0,143.0,7.0,2,76
+Sucrose,4 Estrelas,1.0,8,15,Rerun 7,3.5,4.0,175.0,7.0,2,76
+Sucrose,4 Estrelas,1.0,9,15,Rerun 8,4.3,,,7.0,2,76
+Sucrose,4 Estrelas,1.0,10,15,Rerun 9,4.5,1.0,63.0,7.0,2,76
+Sucrose,4 Estrelas,1.0,11,15,Rerun 10,5.2,5.0,231.0,7.0,2,76
+Sucrose,4 Estrelas,1.0,12,15,Rerun 11,6.0,6.0,294.0,7.0,2,76
+Sucrose,4 Estrelas,1.0,13,15,Rerun 12,6.4,,,7.0,2,76
+Sucrose,4 Estrelas,1.0,14,15,Rerun 13,6.7,,,7.0,2,76
+Sucrose,4 Estrelas,1.0,15,15,Rerun 14,7.0,,,7.0,2,76
+Lynette,4 Estrelas,4.0,1,4,Lançamento,4.0,0.0,0.0,7.0,2,76
+Lynette,4 Estrelas,4.0,2,4,Rerun 1,4.6,5.0,231.0,7.0,2,76
+Lynette,4 Estrelas,4.0,3,4,Rerun 2,5.6,8.0,378.0,7.0,2,76
+Lynette,4 Estrelas,4.0,4,4,Rerun 3,7.0,,,7.0,2,76
+Lan Yan,4 Estrelas,5.3,1,3,Lançamento,5.3,0.0,0.0,7.0,2,56
+Lan Yan,4 Estrelas,5.3,2,3,Rerun 1,6.1,6.0,273.0,7.0,2,56
+Lan Yan,4 Estrelas,5.3,3,3,Rerun 2,7.0,,,7.0,2,56
+Iansan,4 Estrelas,5.5,1,4,Lançamento,5.5,0.0,0.0,7.0,2,56
+Iansan,4 Estrelas,5.5,2,4,Rerun 1,5.7,1.0,84.0,7.0,2,56
+Iansan,4 Estrelas,5.5,3,4,Rerun 2,6.2,3.0,147.0,7.0,2,56
+Iansan,4 Estrelas,5.5,4,4,Rerun 3,7.0,,,7.0,2,56
+Aino,4 Estrelas,6.0,1,4,Lançamento,6.0,0.0,0.0,7.0,2,56
+Aino,4 Estrelas,6.0,2,4,Rerun 1,6.3,,,7.0,2,56
+Aino,4 Estrelas,6.0,3,4,Rerun 2,6.5,,,7.0,2,56
+Aino,4 Estrelas,6.0,4,4,Rerun 3,7.0,,,7.0,2,56
+Alyosha,4 Estrelas,7.0,1,1,Lançamento,7.0,0.0,0.0,7.0,2,76
+Diona,4 Estrelas,1.1,1,15,Lançamento,1.1,0.0,0.0,7.1,1,34
+Diona,4 Estrelas,1.1,2,15,Rerun 1,1.3,,,7.1,1,34
+Diona,4 Estrelas,1.1,3,15,Rerun 2,1.5,,,7.1,1,34
+Diona,4 Estrelas,1.1,4,15,Rerun 3,2.0,,,7.1,1,34
+Diona,4 Estrelas,1.1,5,15,Rerun 4,2.2,,,7.1,1,34
+Diona,4 Estrelas,1.1,6,15,Rerun 5,2.5,2.0,84.0,7.1,1,34
+Diona,4 Estrelas,1.1,7,15,Rerun 6,3.0,3.0,168.0,7.1,1,34
+Diona,4 Estrelas,1.1,8,15,Rerun 7,3.5,4.0,193.0,7.1,1,34
+Diona,4 Estrelas,1.1,9,15,Rerun 8,4.1,4.0,168.0,7.1,1,34
+Diona,4 Estrelas,1.1,10,15,Rerun 9,4.5,3.0,147.0,7.1,1,34
+Diona,4 Estrelas,1.1,11,15,Rerun 10,5.3,6.0,273.0,7.1,1,34
+Diona,4 Estrelas,1.1,12,15,Rerun 11,5.7,,,7.1,1,34
+Diona,4 Estrelas,1.1,13,15,Rerun 12,6.0,1.0,231.0,7.1,1,34
+Diona,4 Estrelas,1.1,14,15,Rerun 13,6.7,,,7.1,1,34
+Diona,4 Estrelas,1.1,15,15,Rerun 14,7.1,,,7.1,1,34
+Chongyun,4 Estrelas,1.1,1,10,Lançamento,1.1,0.0,0.0,7.1,1,34
+Chongyun,4 Estrelas,1.1,2,10,Rerun 1,1.3,1.0,70.0,7.1,1,34
+Chongyun,4 Estrelas,1.1,3,10,Rerun 2,2.0,,,7.1,1,34
+Chongyun,4 Estrelas,1.1,4,10,Rerun 3,2.2,,,7.1,1,34
+Chongyun,4 Estrelas,1.1,5,10,Rerun 4,2.4,,,7.1,1,34
+Chongyun,4 Estrelas,1.1,6,10,Rerun 5,2.7,2.0,147.0,7.1,1,34
+Chongyun,4 Estrelas,1.1,7,10,Rerun 6,3.7,,,7.1,1,34
+Chongyun,4 Estrelas,1.1,8,10,Rerun 7,4.1,2.0,126.0,7.1,1,34
+Chongyun,4 Estrelas,1.1,9,10,Rerun 8,5.4,11.0,483.0,7.1,1,34
+Chongyun,4 Estrelas,1.1,10,10,Rerun 9,7.1,,,7.1,1,34
+Candace,4 Estrelas,3.1,1,7,Lançamento,3.1,0.0,0.0,7.1,1,14
+Candace,4 Estrelas,3.1,2,7,Rerun 1,3.6,4.0,200.0,7.1,1,14
+Candace,4 Estrelas,3.1,3,7,Rerun 2,4.3,5.0,210.0,7.1,1,14
+Candace,4 Estrelas,3.1,4,7,Rerun 3,5.1,6.0,273.0,7.1,1,14
+Candace,4 Estrelas,3.1,5,7,Rerun 4,5.7,5.0,231.0,7.1,1,14
+Candace,4 Estrelas,3.1,6,7,Rerun 5,6.4,5.0,252.0,7.1,1,14
+Candace,4 Estrelas,3.1,7,7,Rerun 6,7.1,,,7.1,1,14
+Faruzan,4 Estrelas,3.3,1,7,Lançamento,3.3,0.0,0.0,7.1,1,34
+Faruzan,4 Estrelas,3.3,2,7,Rerun 1,3.8,4.0,210.0,7.1,1,34
+Faruzan,4 Estrelas,3.3,3,7,Rerun 2,4.4,,,7.1,1,34
+Faruzan,4 Estrelas,3.3,4,7,Rerun 3,4.6,1.0,84.0,7.1,1,34
+Faruzan,4 Estrelas,3.3,5,7,Rerun 4,5.5,7.0,315.0,7.1,1,34
+Faruzan,4 Estrelas,3.3,6,7,Rerun 5,6.2,5.0,210.0,7.1,1,34
+Faruzan,4 Estrelas,3.3,7,7,Rerun 6,7.1,,,7.1,1,34
+Mika,4 Estrelas,3.5,1,8,Lançamento,3.5,0.0,0.0,7.1,1,14
+Mika,4 Estrelas,3.5,2,8,Rerun 1,3.8,2.0,84.0,7.1,1,14
+Mika,4 Estrelas,3.5,3,8,Rerun 2,4.5,5.0,231.0,7.1,1,14
+Mika,4 Estrelas,3.5,4,8,Rerun 3,5.4,7.0,336.0,7.1,1,14
+Mika,4 Estrelas,3.5,5,8,Rerun 4,6.0,4.0,336.0,7.1,1,14
+Mika,4 Estrelas,3.5,6,8,Rerun 5,6.6,,,7.1,1,14
+Mika,4 Estrelas,3.5,7,8,Rerun 6,6.7,,,7.1,1,14
+Mika,4 Estrelas,3.5,8,8,Rerun 7,7.1,,,7.1,1,14
+Dahlia,4 Estrelas,5.7,1,3,Lançamento,5.7,0.0,0.0,7.1,1,14
+Dahlia,4 Estrelas,5.7,2,3,Rerun 1,6.4,5.0,252.0,7.1,1,14
+Dahlia,4 Estrelas,5.7,3,3,Rerun 2,7.1,,,7.1,1,14
+Rosaria,4 Estrelas,1.4,1,15,Lançamento,1.4,0.0,0.0,7.2,0,-7
+Rosaria,4 Estrelas,1.4,2,15,Rerun 1,1.6,,,7.2,0,-7
+Rosaria,4 Estrelas,1.4,3,15,Rerun 2,2.1,,,7.2,0,-7
+Rosaria,4 Estrelas,1.4,4,15,Rerun 3,2.3,,,7.2,0,-7
+Rosaria,4 Estrelas,1.4,5,15,Rerun 4,2.6,2.0,126.0,7.2,0,-7
+Rosaria,4 Estrelas,1.4,6,15,Rerun 5,3.3,5.0,210.0,7.2,0,-7
+Rosaria,4 Estrelas,1.4,7,15,Rerun 6,3.8,4.0,189.0,7.2,0,-7
+Rosaria,4 Estrelas,1.4,8,15,Rerun 7,4.3,,,7.2,0,-7
+Rosaria,4 Estrelas,1.4,9,15,Rerun 8,4.5,,,7.2,0,-7
+Rosaria,4 Estrelas,1.4,10,15,Rerun 9,4.7,1.0,84.0,7.2,0,-7
+Rosaria,4 Estrelas,1.4,11,15,Rerun 10,5.3,4.0,189.0,7.2,0,-7
+Rosaria,4 Estrelas,1.4,12,15,Rerun 11,6.0,,,7.2,0,-7
+Rosaria,4 Estrelas,1.4,13,15,Rerun 12,6.1,0.0,-125.0,7.2,0,-7
+Rosaria,4 Estrelas,1.4,14,15,Rerun 13,6.7,,,7.2,0,-7
+Rosaria,4 Estrelas,1.4,15,15,Rerun 14,7.2,,,7.2,0,-7
+Charlotte,4 Estrelas,4.2,1,4,Lançamento,4.2,0.0,0.0,7.2,0,-7
+Charlotte,4 Estrelas,4.2,2,4,Rerun 1,5.4,10.0,462.0,7.2,0,-7
+Charlotte,4 Estrelas,4.2,3,4,Rerun 2,6.4,8.0,357.0,7.2,0,-7
+Charlotte,4 Estrelas,4.2,4,4,Rerun 3,7.2,,,7.2,0,-7
+Valeriy,4 Estrelas,7.2,1,1,Lançamento,7.2,0.0,0.0,7.2,0,-7
