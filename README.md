@@ -6,7 +6,7 @@ Avaliação 2 (AV2) — Redes Neurais
 
 - Pedro Artur Rolemberg F. Nogueira
 - Pedro Antonio da Silva Izidio
-- Marco Celestino Tavares
+- Marcos Celestino Tavares
 - Alfred
 
 Turma: 6º Período — Data: 28/11/2026
