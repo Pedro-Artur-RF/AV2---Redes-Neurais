@@ -5,7 +5,6 @@ Avaliação 2 (AV2) — Redes Neurais
 ## Integrantes
 
 - Pedro Artur Rolemberg F. Nogueira
-- Pedro Antonio da Silva Izidio
 - Marcos Celestino Tavares
 - Alfred
 
