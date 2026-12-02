@@ -1,11 +1,13 @@
 # Previsor de Rerun de Personagens — Genshin Impact
 
-Trabalho Final da disciplina de Redes Neurais.
+Avaliação 2 (AV2) — Redes Neurais
 
 ## Integrantes
 
-- Pedro Artur Rolemberg Ferreira Nogueira - 01705061
-- Alfred 
+- Pedro Artur Rolemberg F. Nogueira
+- Pedro Antonio da Silva Izidio
+- Marco Celestino Tavares
+- Alfred
 
 Turma: 6º Período — Data: 28/11/2026
 

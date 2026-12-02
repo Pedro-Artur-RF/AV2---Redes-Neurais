@@ -94,7 +94,7 @@ def train(cfg=None):
         print(f"[train] {variant}: épocas={mm.n_iter_} melhor_época={mm.best_epoch_}")
     primary = models[cfg["model"]["variant"]]
 
-    # Rede neural (MLP): mesmo scaler e mesmo split do perceptron; é o modelo principal do trabalho.
+    # Rede neural (MLP): mesmo scaler e mesmo split do perceptron; é o modelo principal da avaliação.
     mlp = fit_mlp(cfg, scaler, tr)
     print(f"[train] mlp: iterações={mlp.n_iter_} loss_final={mlp.loss_:.4f}")
 
